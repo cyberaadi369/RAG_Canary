@@ -161,7 +161,7 @@ RAG_Canary/
 
 ---
 
-## 🤝 MITRE ATLAS Sub-Technique Proposal
+## 🤝 MITRE ATLAS Sub-Technique Proposal Submitted to MITRE 
 
 This repository accompanies a proposed sub-technique under **`AML.T0043` (*Craft Adversarial Data*)**:
 **Unicode Homoglyph & Zero-Width Obfuscation** (cross-referenced with ATT&CK **`T1027`**).
